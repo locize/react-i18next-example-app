@@ -1,4 +1,9 @@
-This is the example app used in [this blog post](https://www.locize.com/blog/react-i18next/).
+> **Archived.** This create-react-app example (i18next 23) is no longer maintained. The current example is
+> [vite-react-ts-i18next-locize](https://github.com/locize/vite-react-ts-i18next-locize) (React 19, Vite, TypeScript,
+> i18next 27), and the step-by-step guide is
+> [React localization: internationalize with i18next](https://www.locize.com/blog/react-i18next).
+
+This was the example app of an earlier version of [this blog post](https://www.locize.com/blog/react-i18next/).
 
 
 A TypeScript version can be found [here](https://github.com/locize/react-i18next-example-app-ts).
